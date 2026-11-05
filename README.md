@@ -98,7 +98,7 @@ The predicted traffic status can then be compared between the Machine Learning a
 ## 📂 Project Structure
 
 ```text
-DSA-Kota-Essen/
+PredikLalin-Essen/
 │
 ├── app.py              # Main Streamlit application
 ├── essen.csv           # Traffic dataset
