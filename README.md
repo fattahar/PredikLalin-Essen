@@ -187,8 +187,8 @@ This project was collaboratively developed by:
 
 | Contributor | Role |
 |---|---|
-| **Fattah Ahmad** | Data Analysis, Machine Learning & Application Development |
-| **[FRIEND'S NAME]** | [Contributor's Role / Contribution] |
+| **Fattah Ahmad Rasyad** | Data Analysis, Machine Learning, Documentation and Report |
+| **Syauqi Akmal Fadhali** | Data Analysis,  Machine Learning, Web Development, Web Deployment |
 
 ---
 
